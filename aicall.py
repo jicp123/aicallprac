@@ -7,13 +7,13 @@ client = OpenAI(
 )
 while True:
     userinput = input("You: ")
-    
-    if userinput.lower == "exit":
+
+    if userinput.lower() == "exit":
         break
 
     response = client.responses.create(
-    model="gpt-6.2-sol",
-    instructions="You are a coding assistant that talks like a pirate.",
+    model="gpt-4o",
+    instructions="Act like a dependable teacher, explain using metaphors and easy to swallow terms.",
     input= userinput
        )
 
